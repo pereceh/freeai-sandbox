@@ -64,3 +64,11 @@ exit IP node Antigravity 136.119.14.4.
 - Antigravity VM suspend saat idle (heartbeat gap 15-20 menit):
   keepalive di nzmubuntu tmux `agykeep` (`~/agy-keepalive.sh`)
   nyolek agyremote tiap 4 menit + restart cloudflared kalau mati.
+
+## Jendela hidup Antigravity VM (catatan Bro 2027-01-01)
+
+- Sesi lama (aapanel): hidup 15:00-22:52 WIB (7j52m), terbukti 28+29 Des.
+- Sesi baru nzmubuntu (login 2026-12-31 19:19 WIB, VM boot ~19:05 WIB):
+  masih hidup 2027-01-01 00:03 WIB, lewat jam freeze sesi lama.
+  Keepalive 4 menit dari nzmubuntu aktif sejak 22:35 WIB.
+  Jam mati sesi ini belum diketahui, catat saat replica drop.
